@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">ريلزي</string>
+
+    <!-- Navigation -->
+    <string name="tab_reels">فيديو</string>
+    <string name="tab_photos">صور</string>
+    <string name="tab_mix">ميكس</string>
+    <string name="tab_library">المكتبة</string>
+    <string name="tab_saved">المحفوظات</string>
+
+    <!-- Permission screen -->
+    <string name="perm_badge">خصوصية تامة على جهازك</string>
+    <string name="perm_title">فيديوهاتك… بأسلوب ريلز</string>
+    <string name="perm_subtitle">امنح التطبيق صلاحية الصور والفيديوهات ليعرض لك كل مقاطع جهازك في شريط عمودي سلس مع إمكانية الإعجاب والحفظ وكتابة التعليقات محلياً.</string>
+    <string name="perm_feature_local">كل البيانات والذكريات محفوظة على تليفونك فقط</string>
+    <string name="perm_feature_swipe">تصفح عمودي سريع مع تشغيل تلقائي متكرر</string>
+    <string name="perm_feature_interact">إعجاب، حفظ للمفضلة، وتعليقات خاصة بكل فيديو</string>
+    <string name="perm_allow_button">السماح بالوصول للفيديوهات</string>
+    <string name="perm_pick_button">اختيار فيديوهات محددة</string>
+    <string name="perm_open_settings">فتح إعدادات التطبيق</string>
+    <string name="perm_denied_hint">يمكنك تفعيل الصلاحية من الإعدادات أو اختيار فيديوهات محددة يدوياً.</string>
+    <string name="perm_partial_banner">عرض جزئي للفيديوهات المحددة</string>
+    <string name="perm_partial_manage">إضافة المزيد</string>
+
+    <!-- Reels screen -->
+    <string name="sort_newest">الأحدث</string>
+    <string name="sort_oldest">الأقدم</string>
+    <string name="sort_shuffle">عشوائي</string>
+    <string name="sort_duration">الأقصر</string>
+    <string name="action_like">إعجاب</string>
+    <string name="action_unlike">إلغاء الإعجاب</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_unsave">إلغاء الحفظ</string>
+    <string name="action_comments">التعليقات</string>
+    <string name="action_mute">كتم الصوت</string>
+    <string name="action_unmute">تشغيل الصوت</string>
+    <string name="action_fill">ملء الشاشة</string>
+    <string name="action_fit">الحجم الأصلي</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_refresh">تحديث الفيديوهات</string>
+    <string name="action_add_video">إضافة فيديو</string>
+    <string name="share_video_title">مشاركة الفيديو</string>
+    <string name="reels_empty_title">لا توجد فيديوهات بعد</string>
+    <string name="reels_empty_subtitle">تأكد من وجود فيديوهات على جهازك أو أضف مقاطع محددة لتبدأ المشاهدة.</string>
+    <string name="reels_video_error">تعذر تشغيل هذا الفيديو</string>
+    <string name="reels_paused">متوقف مؤقتاً</string>
+    <string name="reels_playing">قيد التشغيل</string>
+    <string name="reels_counter">%1$d / %2$d</string>
+    <string name="reels_all_folder">جهازي</string>
+
+    <!-- Comments sheet -->
+    <string name="comments_title">التعليقات</string>
+    <string name="comments_count_label">(%1$d)</string>
+    <string name="comments_empty_title">لا توجد تعليقات على هذا الفيديو</string>
+    <string name="comments_empty_subtitle">اكتب ملاحظة أو ذكرى لتبقى محفوظة مع الفيديو على جهازك.</string>
+    <string name="comments_input_hint">اكتب تعليقاً أو ملاحظة…</string>
+    <string name="comments_send">إرسال</string>
+    <string name="comments_delete">حذف التعليق</string>
+    <string name="comments_author_me">أنا</string>
+    <string name="quick_comment_1">ذكرى جميلة ✨</string>
+    <string name="quick_comment_2">أحلى لحظة</string>
+    <string name="quick_comment_3">فيديو مهم</string>
+    <string name="quick_comment_4">راجعها تاني</string>
+
+    <!-- Relative time -->
+    <string name="time_now">الآن</string>
+    <string name="time_minutes">منذ %1$d د</string>
+    <string name="time_hours">منذ %1$d س</string>
+    <string name="time_days">منذ %1$d ي</string>
+
+    <!-- Library screen -->
+    <string name="library_title">مكتبة الفيديوهات</string>
+    <string name="library_count">%1$d فيديو</string>
+    <string name="library_search_hint">ابحث باسم الفيديو أو المجلد…</string>
+    <string name="library_clear_search">مسح البحث</string>
+    <string name="library_all_folders">الكل</string>
+    <string name="library_empty_search">لا توجد نتائج مطابقة لبحثك</string>
+    <string name="library_no_videos">لا توجد فيديوهات متاحة حالياً</string>
+
+    <!-- Saved screen -->
+    <string name="saved_title">مجموعتي</string>
+    <string name="saved_tab_bookmarks">المحفوظة</string>
+    <string name="saved_tab_likes">أعجبتني</string>
+    <string name="saved_tab_comments">بتعليقات</string>
+    <string name="saved_empty_bookmarks_title">لم تحفظ أي فيديو بعد</string>
+    <string name="saved_empty_bookmarks_subtitle">اضغط على أيقونة الحفظ أثناء مشاهدة الريلز للوصول السريع لاحقاً.</string>
+    <string name="saved_empty_likes_title">لا توجد إعجابات بعد</string>
+    <string name="saved_empty_likes_subtitle">اضغط مرتين على أي فيديو أو اضغط زر القلب لإضافته هنا.</string>
+    <string name="saved_empty_comments_title">لا توجد فيديوهات بتعليقات</string>
+    <string name="saved_empty_comments_subtitle">أضف تعليقاً أو ملاحظة على أي فيديو ليظهر في هذه القائمة.</string>
+    <string name="saved_comments_count">%1$d تعليق</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_permission_hero">توضيح بطاقات الريلز</string>
+    <string name="cd_empty_illustration">شريط سينما فارغ</string>
+    <string name="cd_video_thumbnail">معاينة الفيديو %1$s</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_toggle_light">التبديل إلى الوضع الفاتح</string>
+    <string name="cd_toggle_dark">التبديل إلى الوضع الداكن</string>
+    <string name="reels_cycle_reset">خلصت كل العناصر! بدأت جولة جديدة</string>
+    <string name="reels_unwatched_remaining">متبقي %1$d</string>
+    <string name="mix_ratio_badge">فيديو %1$d%% • صور %2$d%%</string>
+    <string name="mix_ratio_title">نسبة الميكس</string>
+    <string name="mix_videos_label">فيديوهات %1$d%%</string>
+    <string name="mix_photos_label">صور %1$d%%</string>
+    <string name="mix_apply_ratio">تطبيق النسبة</string>
+    <string name="photos_empty_title">لا توجد صور بعد</string>
+    <string name="photos_empty_subtitle">تأكد من منح صلاحية الصور لتتصفح صور جهازك بنفس أسلوب الريلز.</string>
+    <string name="mix_empty_title">لا توجد صور أو فيديوهات بعد</string>
+    <string name="mix_empty_subtitle">امنح صلاحية الصور والفيديوهات لبدء عرض الميكس.</string>
+    <string name="media_type_photo">صورة</string>
+    <string name="media_type_video">فيديو</string>
+</resources>
